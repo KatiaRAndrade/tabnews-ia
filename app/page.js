@@ -45,7 +45,7 @@ export default async function Home() {
     >
       <Confetti />
 
-      <h1 style={{ fontSize: "2.5rem", margin: 0 }}>🚧 Em Obras 🚧</h1>
+      <h1 style={{ fontSize: "2.5rem", margin: 0 }}>🚧 Em Construção 🚧</h1>
 
       <p style={{ fontSize: "1.25rem", maxWidth: "40rem", margin: 0 }}>
         Estamos neste exato momento reconstruindo o Tabnews, um lugar na
