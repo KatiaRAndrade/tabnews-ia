@@ -30,9 +30,3 @@ describe("GET /api/v1/status", () => {
     expect(opened_connections).toBeLessThanOrEqual(max_connections);
   });
 });
-
-describe("GET /api/v1/status sem asserção", () => {
-  test("acessa a rota mas não confere nada", async () => {
-    await fetch(`${BASE_URL}/api/v1/status`);
-  });
-});
